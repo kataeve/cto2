@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Деньги Онлайн - Финансовый портал</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>Деньги<span>Онлайн</span></h1>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#news">Новости</a></li>
+                        <li><a href="#currency">Курсы валют</a></li>
+                        <li><a href="banks.html#credits">Кредиты</a></li>
+                        <li><a href="banks.html#deposits">Вклады</a></li>
+                        <li><a href="#calculators">Калькуляторы</a></li>
+                        <li><a href="#articles">Статьи</a></li>
+                    </ul>
+                </nav>
+                <div class="search-box">
+                    <input type="text" placeholder="Поиск...">
+                    <button type="button">🔍</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Ваш надежный финансовый помощник</h2>
+                    <p>Актуальные курсы валют, лучшие предложения банков, финансовые новости и калькуляторы</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Начать сейчас</button>
+                        <button class="btn-secondary">Подробнее</button>
+                    </div>
+                </div>
+                <div class="currency-ticker">
+                    <div class="ticker-item">
+                        <span class="currency">USD</span>
+                        <span class="rate" id="usd-rate">91.50</span>
+                        <span class="change positive">+0.5%</span>
+                    </div>
+                    <div class="ticker-item">
+                        <span class="currency">EUR</span>
+                        <span class="rate" id="eur-rate">99.20</span>
+                        <span class="change negative">-0.3%</span>
+                    </div>
+                    <div class="ticker-item">
+                        <span class="currency">CNY</span>
+                        <span class="rate" id="cny-rate">12.60</span>
+                        <span class="change positive">+0.1%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-tools">
+            <div class="container">
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <div class="tool-icon">💰</div>
+                        <h3>Кредитный калькулятор</h3>
+                        <p>Рассчитайте ежемесячный платеж и переплату</p>
+                        <button class="tool-btn">Рассчитать</button>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-icon">🏦</div>
+                        <h3>Вкладный калькулятор</h3>
+                        <p>Узнайте доходность вашего вклада</p>
+                        <button class="tool-btn">Рассчитать</button>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-icon">📈</div>
+                        <h3>Инвестиционный калькулятор</h3>
+                        <p>Рассчитайте потенциальную доходность</p>
+                        <button class="tool-btn">Рассчитать</button>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-icon">💱</div>
+                        <h3>Конвертер валют</h3>
+                        <p>Быстрый конвертер валют</p>
+                        <button class="tool-btn">Конвертировать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news-section">
+            <div class="container">
+                <h2>Последние новости</h2>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=Финансы" alt="Новость">
+                        </div>
+                        <div class="news-content">
+                            <span class="news-category">Экономика</span>
+                            <h3>Центральный банк снизил ключевую ставку</h3>
+                            <p>Совет директоров ЦБ РФ принял решение снизить ключевую ставку на 0.25 процентных пункта...</p>
+                            <div class="news-meta">
+                                <span class="date">15 минут назад</span>
+                                <span class="comments">12 комментариев</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://via.placeholder.com/300x200/50c878/ffffff?text=Банки" alt="Новость">
+                        </div>
+                        <div class="news-content">
+                            <span class="news-category">Банки</span>
+                            <h3>Сбербанк запустил новую кредитную программу</h3>
+                            <p>Крупнейший банк страны представил новые условия ипотечного кредитования с низкой ставкой...</p>
+                            <div class="news-meta">
+                                <span class="date">1 час назад</span>
+                                <span class="comments">8 комментариев</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://via.placeholder.com/300x200/ff6b6b/ffffff?text=Рынок" alt="Новость">
+                        </div>
+                        <div class="news-content">
+                            <span class="news-category">Рынок</span>
+                            <h3>Российский рынок акций показывает рост</h3>
+                            <p>Индексы МосБиржи завершили торговую сессию в зеленой зоне на фоне позитивных новостей...</p>
+                            <div class="news-meta">
+                                <span class="date">2 часа назад</span>
+                                <span class="comments">15 комментариев</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="currency" class="currency-section">
+            <div class="container">
+                <h2>Курсы валют</h2>
+                <div class="currency-table-container">
+                    <table class="currency-table">
+                        <thead>
+                            <tr>
+                                <th>Валюта</th>
+                                <th>Покупка</th>
+                                <th>Продажа</th>
+                                <th>Изменение</th>
+                                <th>График</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="currency-name">
+                                    <span class="flag">🇺🇸</span>
+                                    <span>Доллар США</span>
+                                </td>
+                                <td class="buy-rate">91.20</td>
+                                <td class="sell-rate">91.80</td>
+                                <td class="change positive">+0.5%</td>
+                                <td><button class="chart-btn">📊</button></td>
+                            </tr>
+                            <tr>
+                                <td class="currency-name">
+                                    <span class="flag">🇪🇺</span>
+                                    <span>Евро</span>
+                                </td>
+                                <td class="buy-rate">98.90</td>
+                                <td class="sell-rate">99.50</td>
+                                <td class="change negative">-0.3%</td>
+                                <td><button class="chart-btn">📊</button></td>
+                            </tr>
+                            <tr>
+                                <td class="currency-name">
+                                    <span class="flag">🇨🇳</span>
+                                    <span>Юань</span>
+                                </td>
+                                <td class="buy-rate">12.50</td>
+                                <td class="sell-rate">12.70</td>
+                                <td class="change positive">+0.1%</td>
+                                <td><button class="chart-btn">📊</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="calculators" class="calculators-section">
+            <div class="container">
+                <h2>Финансовые калькуляторы</h2>
+                <div class="calculator-tabs">
+                    <button class="tab-btn active" data-tab="credit">Кредитный</button>
+                    <button class="tab-btn" data-tab="deposit">Вкладный</button>
+                    <button class="tab-btn" data-tab="converter">Конвертер</button>
+                </div>
+                <div class="calculator-content">
+                    <div class="calculator-panel active" id="credit-calculator">
+                        <h3>Кредитный калькулятор</h3>
+                        <div class="calculator-form">
+                            <div class="form-group">
+                                <label>Сумма кредита</label>
+                                <input type="number" id="loan-amount" value="1000000" min="10000" max="10000000">
+                                <span class="unit">руб.</span>
+                            </div>
+                            <div class="form-group">
+                                <label>Срок кредита</label>
+                                <input type="number" id="loan-term" value="60" min="1" max="360">
+                                <span class="unit">мес.</span>
+                            </div>
+                            <div class="form-group">
+                                <label>Ставка</label>
+                                <input type="number" id="loan-rate" value="15" min="1" max="50" step="0.1">
+                                <span class="unit">%</span>
+                            </div>
+                            <button class="calculate-btn">Рассчитать</button>
+                        </div>
+                        <div class="calculator-results">
+                            <div class="result-item">
+                                <span class="label">Ежемесячный платеж:</span>
+                                <span class="value" id="monthly-payment">23,790 руб.</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="label">Переплата:</span>
+                                <span class="value" id="total-overpayment">427,400 руб.</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="label">Общая сумма:</span>
+                                <span class="value" id="total-payment">1,427,400 руб.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="calculator-panel" id="deposit-calculator">
+                        <h3>Вкладный калькулятор</h3>
+                        <div class="calculator-form">
+                            <div class="form-group">
+                                <label>Сумма вклада</label>
+                                <input type="number" id="deposit-amount" value="500000" min="1000" max="10000000">
+                                <span class="unit">руб.</span>
+                            </div>
+                            <div class="form-group">
+                                <label>Срок вклада</label>
+                                <input type="number" id="deposit-term" value="12" min="1" max="60">
+                                <span class="unit">мес.</span>
+                            </div>
+                            <div class="form-group">
+                                <label>Ставка</label>
+                                <input type="number" id="deposit-rate" value="8" min="1" max="20" step="0.1">
+                                <span class="unit">%</span>
+                            </div>
+                            <button class="calculate-btn">Рассчитать</button>
+                        </div>
+                        <div class="calculator-results">
+                            <div class="result-item">
+                                <span class="label">Доходность:</span>
+                                <span class="value" id="deposit-income">40,000 руб.</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="label">Итоговая сумма:</span>
+                                <span class="value" id="deposit-total">540,000 руб.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="calculator-panel" id="converter-calculator">
+                        <h3>Конвертер валют</h3>
+                        <div class="converter-form">
+                            <div class="converter-row">
+                                <select id="from-currency">
+                                    <option value="RUB">RUB - Российский рубль</option>
+                                    <option value="USD">USD - Доллар США</option>
+                                    <option value="EUR">EUR - Евро</option>
+                                    <option value="CNY">CNY - Китайский юань</option>
+                                </select>
+                                <input type="number" id="from-amount" value="1000" min="0">
+                            </div>
+                            <div class="swap-btn" onclick="swapCurrencies()">⇅</div>
+                            <div class="converter-row">
+                                <select id="to-currency">
+                                    <option value="USD">USD - Доллар США</option>
+                                    <option value="RUB">RUB - Российский рубль</option>
+                                    <option value="EUR">EUR - Евро</option>
+                                    <option value="CNY">CNY - Китайский юань</option>
+                                </select>
+                                <input type="number" id="to-amount" readonly>
+                            </div>
+                            <button class="calculate-btn">Конвертировать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Деньги Онлайн</h3>
+                    <p>Ваш надежный финансовый помощник с 2024 года</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🐦</a>
+                        <a href="#">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Разделы</h4>
+                    <ul>
+                        <li><a href="#news">Новости</a></li>
+                        <li><a href="#currency">Курсы валют</a></li>
+                        <li><a href="banks.html#credits">Кредиты</a></li>
+                        <li><a href="banks.html#deposits">Вклады</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Инструменты</h4>
+                    <ul>
+                        <li><a href="#calculators">Калькуляторы</a></li>
+                        <li><a href="#converter">Конвертер</a></li>
+                        <li><a href="#rates">Ставки</a></li>
+                        <li><a href="#analysis">Аналитика</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>О сайте</h4>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Реклама</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Деньги Онлайн. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
