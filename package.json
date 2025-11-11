@@ -1,0 +1,23 @@
+{
+  "name": "interior-designer-portfolio",
+  "version": "1.0.0",
+  "description": "Профессиональный одностраничный адаптивный сайт для дизайнера интерьеров из Краснодара",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": [
+    "portfolio",
+    "interior-design",
+    "krasnodar",
+    "web-design"
+  ],
+  "author": "Interior Designer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/interior-designer-portfolio.git"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
