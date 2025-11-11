@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Пошаговый гид о том, как разработать современный сайт вместе с AI-помощником: от идеи до запуска.">
+  <title>Создай сайт вместе с AI‑помощником</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero__inner">
+      <nav class="hero__nav" aria-label="Быстрая навигация">
+        <a class="logo" href="#top" aria-label="AI Web Studio — на главную">AI&nbsp;Web&nbsp;Studio</a>
+        <div class="hero__links">
+          <a href="#workflow" class="hero__link">Как это работает</a>
+          <a href="#roadmap" class="hero__link">План запуска</a>
+          <a href="#prompt-library" class="hero__link">Промпты</a>
+          <a href="#faq" class="hero__link">FAQ</a>
+        </div>
+        <a class="button button--outline" href="#cta">Начать</a>
+      </nav>
+      <div class="hero__content">
+        <div class="hero__text">
+          <p class="hero__eyebrow">AI-консалтинг • Web • MVP</p>
+          <h1>Создай сайт вместе с AI‑помощником</h1>
+          <p class="hero__description">Запусти современный лендинг или многостраничный сайт в пару итераций. Планируй структуру, генерируй контент и получай готовый код с помощью ассистента.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#roadmap">С чего начать →</a>
+            <a class="button button--ghost" href="#prompt-library">Открыть промпты</a>
+          </div>
+          <dl class="hero__stats">
+            <div class="hero__stat">
+              <dt>⏱️ До 15 минут</dt>
+              <dd>первый прототип лендинга</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>🧠 5 подсказок</dt>
+              <dd>чтобы описать проект ассистенту</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>🚀 3 итерации</dt>
+              <dd>на путь от концепта до релиза</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero__panel" role="presentation">
+          <p class="hero__panel-title">Пример диалога</p>
+          <div class="chat-card">
+            <div class="chat-card__message chat-card__message--user">
+              <span class="chat-card__author">Ты:</span>
+              <p>«Помоги придумать структуру лендинга для курса по UX, аудитория — дизайнеры-новички»</p>
+            </div>
+            <div class="chat-card__message chat-card__message--ai">
+              <span class="chat-card__author">AI:</span>
+              <p>«Предлагаю 6 блоков: герой, выгоды, программа, автор, отзывы, FAQ. Вот пример текстов и сетка...»</p>
+            </div>
+            <div class="chat-card__message chat-card__message--user">
+              <span class="chat-card__author">Ты:</span>
+              <p>«Сгенерируй HTML и CSS для секции “Программа курса” в минималистичном стиле»</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Как работать с ассистентом, чтобы получить сайт</h2>
+          <p>Чётко описанный контекст и последовательность запросов экономят часы ручная работы.</p>
+        </div>
+        <div class="grid grid--three">
+          <article class="card">
+            <div class="card__icon">🧭</div>
+            <h3>1. Сформулируй задачу</h3>
+            <p>Определи цель сайта, аудиторию, ключевые разделы и стиль. Чем конкретнее, тем лучше результат.</p>
+            <ul class="card__list">
+              <li>Тип сайта (лендинг, блог, магазин)</li>
+              <li>Основная цель (лиды, продажи, подписки)</li>
+              <li>Референсы и ограничения</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon">🛠️</div>
+            <h3>2. Генерируй дизайн и контент</h3>
+            <p>Попроси ассистента предложить структуру, тексты, палитры, рекомендации по UI. Уточняй до нужного уровня.</p>
+            <p class="card__note">Используй готовые промпты ниже, чтобы ускориться.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">💻</div>
+            <h3>3. Получи код и адаптируй</h3>
+            <p>Когда контент готов, запроси HTML/CSS/JS. Скопируй в редактор, протестируй и попроси доработки.</p>
+            <ul class="card__list">
+              <li>Проси ассистента разбить код на файлы</li>
+              <li>Добавляй комментарии к изменениям</li>
+              <li>Сохраняй итог в репозитории</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section section--muted">
+      <div class="container">
+        <div class="section__header">
+          <h2>Пошаговый план запуска за один день</h2>
+          <p>Следуй дорожной карте, комбинируя свою экспертизу с подсказками ассистента.</p>
+        </div>
+        <ol class="roadmap">
+          <li class="roadmap__item">
+            <h3>Утро · Исследование</h3>
+            <p>Собери вводные: аудитория, ценность, проблемы, референсы. Передай ассистенту краткое описание проекта.</p>
+          </li>
+          <li class="roadmap__item">
+            <h3>День · Дизайн и структура</h3>
+            <p>Сгенерируй карту сайта, структуру блоков, тексты ключевых секций и визуальные идеи.</p>
+          </li>
+          <li class="roadmap__item">
+            <h3>Вечер · Реализация</h3>
+            <p>Запроси готовый код, адаптируй под бренд, протестируй и задеплой. Ассистент поможет с фиксом багов.</p>
+          </li>
+          <li class="roadmap__item roadmap__item--highlight">
+            <h3>Ночь · Автоматизация</h3>
+            <p>Если нужно, попроси инструкцию для хоста (Vercel, Netlify, GitHub Pages) или настрой CMS.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="prompt-library" class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2>Готовые промпты для ключевых этапов</h2>
+          <p>Скопируй и адаптируй — либо используй как шаблон для собственного общения.</p>
+        </div>
+        <div class="prompt-grid">
+          <article class="prompt-card" data-prompt>
+            <header>
+              <h3>Стартовый бриф</h3>
+              <button class="button button--icon" type="button" data-copy-button aria-label="Скопировать промпт">
+                <span>Скопировать</span>
+              </button>
+            </header>
+            <pre data-prompt-text>Ты — продуктовый дизайнер. Помоги мне спланировать сайт.
+Цель: получить заявки на консультации по маркетингу.
+Аудитория: основатели IT-стартапов на ранней стадии.
+Структура: герой, социальное доказательство, услуги, кейсы, CTA.
+Опиши структуру блоков и предложи ключевые сообщения.</pre>
+          </article>
+          <article class="prompt-card" data-prompt>
+            <header>
+              <h3>Генерация дизайна</h3>
+              <button class="button button--icon" type="button" data-copy-button aria-label="Скопировать промпт">
+                <span>Скопировать</span>
+              </button>
+            </header>
+            <pre data-prompt-text>Выступай как арт-директор. Подбери цветовую палитру и стилевые приёмы для сайта курса по UX-дизайну.
+Формат ответа: палитра (hex), типографика (названия шрифтов), рекомендации по UI (сетке, акцентам).</pre>
+          </article>
+          <article class="prompt-card" data-prompt>
+            <header>
+              <h3>Запрос кода</h3>
+              <button class="button button--icon" type="button" data-copy-button aria-label="Скопировать промпт">
+                <span>Скопировать</span>
+              </button>
+            </header>
+            <pre data-prompt-text>Сгенерируй адаптивный HTML и CSS для секции "Отзывы".
+Стиль: минимализм, фон светлый, карточки с закруглениями.
+Сделай структуру под три отзыва с именами и должностями.
+Ответ разбей на файлы index.html и styles.css.</pre>
+          </article>
+          <article class="prompt-card" data-prompt>
+            <header>
+              <h3>Итерации и QA</h3>
+              <button class="button button--icon" type="button" data-copy-button aria-label="Скопировать промпт">
+                <span>Скопировать</span>
+              </button>
+            </header>
+            <pre data-prompt-text>Проанализируй следующий HTML/CSS и предложи улучшения по доступности, семантике и скорости загрузки.
+Укажи конкретные изменения в формате чек-листа.</pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="toolkit" class="section section--muted">
+      <div class="container">
+        <div class="section__header">
+          <h2>Набор инструментов для любых задач</h2>
+          <p>Комбинируй ассистента с удобными платформами, чтобы ускорить разработку.</p>
+        </div>
+        <div class="grid grid--three">
+          <article class="stack-card">
+            <h3>Low-code запуск</h3>
+            <ul>
+              <li><strong>Framer</strong> — быстрая визуальная сборка</li>
+              <li><strong>Webflow</strong> — гибкий редактор с CMS</li>
+              <li><strong>Tilda</strong> — готовые блоки и адаптив</li>
+            </ul>
+            <p>AI может генерировать тексты и стиль, а ты переносишь их в редактор.</p>
+          </article>
+          <article class="stack-card">
+            <h3>Кодовая реализация</h3>
+            <ul>
+              <li><strong>Next.js / React</strong> — сложные проекты</li>
+              <li><strong>Astro</strong> — лёгкие статические сайты</li>
+              <li><strong>Tailwind CSS</strong> — быстрая стилизация</li>
+            </ul>
+            <p>Попроси ассистента генерировать компоненты и тесты, а сам контролируй архитектуру.</p>
+          </article>
+          <article class="stack-card">
+            <h3>Сопровождение</h3>
+            <ul>
+              <li><strong>Vercel / Netlify</strong> — деплой в один клик</li>
+              <li><strong>Notion</strong> — хранение контента</li>
+              <li><strong>GitHub</strong> — версия кода и ревью</li>
+            </ul>
+            <p>Ассистент поможет с настройкой пайплайна и документацией.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container faq">
+        <div class="section__header">
+          <h2>Частые вопросы</h2>
+          <p>Ответы, которые экономят время перед стартом.</p>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Нужно ли уметь программировать?</summary>
+            <p>Нет, но базовые знания HTML и CSS ускорят процесс. Ассистент может объяснить любую часть кода и предложить визуальные правки.</p>
+          </details>
+          <details>
+            <summary>Как проверять качество кода?</summary>
+            <p>Проси ассистента написать тесты, чек-лист доступности и провести ревью. Дополнительно прогоняй сайт через Lighthouse и валидаторы.</p>
+          </details>
+          <details>
+            <summary>Что, если нужны изображения?</summary>
+            <p>AI подскажет референсы, палитры и поможет сформулировать запросы для Midjourney, DALL·E или других генераторов.</p>
+          </details>
+          <details>
+            <summary>Как организовать совместную работу команды?</summary>
+            <p>Создайте общий документ с брифом, ведите переписку с ассистентом в виде задач. Используйте GitHub или Trello для фиксации прогресса.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="section section--cta">
+      <div class="container section--cta__inner">
+        <div>
+          <h2>Готов сделать первый шаг?</h2>
+          <p>Собери вводные, открой ассистента и отправь стартовый промпт. Через несколько минут получишь дизайн-концепцию.</p>
+        </div>
+        <a class="button button--inverted" href="#prompt-library">Начать с промптов</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="logo">AI&nbsp;Web&nbsp;Studio</p>
+        <p class="footer__note">Гайд по совместной разработке сайтов с AI. Обновляй, дополняй, делись с командой.</p>
+      </div>
+      <div class="footer__links" aria-label="Полезные ссылки">
+        <a href="#workflow">Методика</a>
+        <a href="#roadmap">План</a>
+        <a href="#prompt-library">Промпты</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
