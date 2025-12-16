@@ -49,3 +49,6 @@ __pycache__/
 *.so
 .Python
 create_images.py
+
+# Telegram config (contains sensitive tokens)
+telegram-config.js
